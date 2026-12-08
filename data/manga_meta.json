@@ -1,0 +1,32 @@
+{
+  "dragon-ball-full-color__akira-toriyama__shueisha": {
+    "meta_source": "anilist",
+    "anilist_id": 30042,
+    "anilist_title_en": "Dragon Ball",
+    "anilist_title_romaji": "Dragon Ball",
+    "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30042-4SetGiEbGc9x.jpg",
+    "jp_start_year": 1984,
+    "jp_end_year": 1995,
+    "jp_volumes": 42,
+    "synopsis_en": "Dragon Ball follows the adventures of Son Goku from his childhood through adulthood as he trains in martial arts and explores the world in search of the seven mystical orbs known as the Dragon Balls, which can summon a wish-granting dragon when gathered. Along his journey, Goku makes several friends and battles a wide variety of villains, many of whom also seek the Dragon Balls for their own desires, along the way becoming the strongest warrior in the universe.",
+    "added_at": "2000-01-01",
+    "baseline_pre_2027": true,
+    "last_volumes_owned": 42,
+    "last_status": "Complete"
+  },
+  "god-mazinger__go-nagai__shueisha": {
+    "meta_source": "anilist",
+    "anilist_id": 94449,
+    "anilist_title_en": null,
+    "anilist_title_romaji": "God Mazinger",
+    "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx94449-3vhaAefiXr7X.jpg",
+    "jp_start_year": 1984,
+    "jp_end_year": 1984,
+    "jp_volumes": 4,
+    "synopsis_en": "Summoned across time and space by the prayers of Queen Aila of the ancient Kingdom of Mu, Japanese teenager Yamato Hino awakens a colossal stone deity—God Mazinger—to defend Mu from the invading Dinosaur Empire led by Emperor Dorado.",
+    "added_at": "2000-01-01",
+    "baseline_pre_2027": true,
+    "last_volumes_owned": 3,
+    "last_status": "Complete"
+  }
+}
