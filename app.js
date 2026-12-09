@@ -34,7 +34,7 @@
     metaMap: {},
     wrappedLog: {},
     theme: "light",
-    lang: "en", // en | romaji | it | ja
+    lang: "es", // es | romaji | en | ja
     view: "creator", // creator | grid
     creatorSort: "count", // count | alpha
     inProgressOnly: false,
@@ -318,11 +318,11 @@
     if (lang === "romaji") {
       return item.Title_jp || item.Title_en || item.Title || "Untitled";
     }
-    if (lang === "it") {
-      return item.Title || item.Title_en || item.Title_jp || "Untitled";
+    if (lang === "en") {
+      return item.Title_en || item.Title || item.Title_jp || "Untitled";
     }
-    // EN default with automatic fallback to Title_jp Romaji when Title_en is blank
-    return item.Title_en || item.Title_jp || item.Title || "Untitled";
+    // ES default with automatic fallback to Title_jp Romaji when Title is blank
+    return item.Title || item.Title_jp || item.Title_en || "Untitled";
   }
 
   function getAuthorSummary(item) {
@@ -564,7 +564,7 @@
 
     const params = new URLSearchParams(rawHash);
 
-    state.lang = ["en", "romaji", "it", "ja"].includes(params.get("lang")) ? params.get("lang") : "en";
+    state.lang = ["es", "romaji", "en", "ja"].includes(params.get("lang")) ? params.get("lang") : "es";
     state.view = params.get("view") === "grid" ? "grid" : "creator";
     state.creator = params.get("creator") || "all";
     state.artist = params.get("artist") || "all";
@@ -619,7 +619,7 @@
 
   function updateHashFromState() {
     const params = new URLSearchParams();
-    if (state.lang !== "en") params.set("lang", state.lang);
+    if (state.lang !== "es") params.set("lang", state.lang);
     if (state.view !== "creator") params.set("view", state.view);
     if (state.creator !== "all") params.set("creator", state.creator);
     if (state.artist !== "all") params.set("artist", state.artist);
