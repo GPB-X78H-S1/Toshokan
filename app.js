@@ -1127,10 +1127,10 @@
     // Title & 4 Title Variants
     dom.detailTitle.textContent = displayTitle;
     const titleRows = [
-      ["English", item.Title_en || "—"],
+      ["Spanish", item.Title || "—"],
       ["Romaji", item.Title_jp || "—"],
       ["Japanese", item.Title_ja || "—"],
-      ["Italian Edition", item.Title || "—"],
+      ["English", item.Title_en || "—"],
     ];
     const titlesFrag = document.createDocumentFragment();
     for (const [label, value] of titleRows) {
