@@ -27,6 +27,21 @@
     "jp_start_year": 1972,
     "jp_end_year": 1973,
     "jp_volumes": 4,
-    "synopsis_en": "Go Nagai's landmark manga that defined the piloted Super Robot genre. Mortally wounded by the minions of the mad scientist Dr. Hell, Professor Juzo Kabuto entrusts his grandson Koji with Mazinger Z—a colossal mecha forged from Super-Alloy Z capable of becoming either a god or a devil."
+    "synopsis_en": "Mazinger Z fue uno de los mangas que sentó las bases del género de los robots gigantes y, un auténtico fenómeno en todo el mundo. Con el objetivo de luchar contra las fuerzas del mal, el genial profesor Juzo Kabuto investigó todo tipo de materiales hasta dar con la aleación Z, un metal de poder inimaginable que utilizó para crear a Mazinger Z , un robot tripulable que pretende utilizar en la batalla. Pero cuando sus enemigos le hieren de muerte, pasa el testigo a su nieto Koji, que toma los mandos del poderoso Mazinger para enfrentarse, ahora y siempre, a los malvados planes del Dr. Infierno y sus secuaces. Las aventuras del joven Koji a los mandos del imparable Mazinger se han ganado a pulso un lugar de honor en la historia del manga, ¡una historia que no puede faltar!"
+  },
+   "touch__mitsuru-adachi__shogakukan": {
+    "added_at": "2000-01-01",
+    "baseline_pre_2027": true,
+    "last_volumes_owned": 26,
+    "last_status": "Complete",
+    "anilist_id": 31013,
+    "meta_source": "anilist",
+    "anilist_title_en": "Touch",
+    "anilist_title_romaji": "Tacchi",
+    "cover_url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx31013-Suolsv3rhJnA.jpg",
+    "jp_start_year": 1981,
+    "jp_end_year": 1986,
+    "jp_volumes": 26,
+    "synopsis_en": "Kazuya y Tatsuya son dos hermanos gemelos a los que les apasiona el béisbol y quieren clasificarse para el Koishen. Como apoyo tendrán a Minami, su vecina y compañera que acabará formando parte del triángulo amoroso."
   }
 }
