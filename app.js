@@ -841,19 +841,19 @@
     const rate = seriesCount > 0 ? (upToDateOrComplete / seriesCount) * 100 : 0;
 
     dom.kpiVolumesOwned.textContent = volumesOwned.toLocaleString();
-    dom.kpiVolumesSub.textContent = `Across ${seriesCount} ${seriesCount === 1 ? "series" : "series"}`;
+    dom.kpiVolumesSub.textContent = `de ${seriesCount} ${seriesCount === 1 ? "series" : "series"}`;
 
     dom.kpiSeriesCount.textContent = seriesCount.toLocaleString();
-    dom.kpiSeriesSub.textContent = `${completeCount} Complete`;
+    dom.kpiSeriesSub.textContent = `${completeCount} completas`;
 
     dom.kpiCompletionRate.textContent = `${rate.toFixed(seriesCount > 0 && rate % 1 !== 0 ? 1 : 0)}%`;
-    dom.kpiCompletionSub.textContent = `${upToDateOrComplete} of ${seriesCount} complete or up to date`;
+    dom.kpiCompletionSub.textContent = `${upToDateOrComplete} of ${seriesCount} completas o al día`;
 
     dom.kpiVolumesRemaining.textContent = volumesRemaining.toLocaleString();
     dom.kpiRemainingSub.textContent =
       incompleteCount > 0
-        ? `Across ${incompleteCount} incomplete ${incompleteCount === 1 ? "series" : "series"}`
-        : "No incomplete series";
+        ? `de ${incompleteCount} incomplete ${incompleteCount === 1 ? "series" : "series"}`
+        : "Todas las series están completas y al día";
   }
 
   // ---------------------------------------------------------------------------
