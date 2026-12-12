@@ -847,7 +847,7 @@
     dom.kpiSeriesSub.textContent = `${completeCount} completas`;
 
     dom.kpiCompletionRate.textContent = `${rate.toFixed(seriesCount > 0 && rate % 1 !== 0 ? 1 : 0)}%`;
-    dom.kpiCompletionSub.textContent = `${upToDateOrComplete} of ${seriesCount} completas o al día`;
+    dom.kpiCompletionSub.textContent = `${upToDateOrComplete} de ${seriesCount} completas o al día`;
 
     dom.kpiVolumesRemaining.textContent = volumesRemaining.toLocaleString();
     dom.kpiRemainingSub.textContent =
